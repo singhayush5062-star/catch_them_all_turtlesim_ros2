@@ -1,0 +1,3 @@
+float64 temperature
+bool are_motors_ok
+string debug_message

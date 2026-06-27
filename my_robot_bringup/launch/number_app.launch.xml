@@ -1,0 +1,4 @@
+<launch>
+    <node pkg="my_py_pkg" exec="number_publisher"  output="screen"/>
+    <node pkg="my_py_pkg" exec="number_counter"  output="screen"/>
+</launch>

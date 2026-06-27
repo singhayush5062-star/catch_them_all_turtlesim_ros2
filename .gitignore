@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# ROS2
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# Linux
+*.swp
+*~
+
+# Python virtual environment
+venv/
+.env/
+
+# Colcon
+compile_commands.json
+
+# Misc
+.DS_Store

@@ -1,0 +1,51 @@
+## Configuration for the catch_them_all demo
+## All parameters are grouped by node name (node must use the same name in code)
+
+turtle_spawner:
+  ros__parameters:
+    # Prefix used when naming spawned turtles (e.g. my_turtle1, my_turtle2)
+    turtle_name_prefix: "ayush_turtle"
+
+    # How many turtles to spawn per second (float). Timer period = 1.0 / spawn_frequency
+    spawn_frequency: 1.0
+
+    # Spawn bounds (turtlesim arena is ~0.0 - 11.0)
+    spawn_x_min: 0.5
+    spawn_x_max: 10.5
+    spawn_y_min: 0.5
+    spawn_y_max: 10.5
+
+
+turtle_mover:
+  ros__parameters:
+    # Linear speed bounds applied to randomly generated movement commands
+    min_linear_speed: 0.5
+    max_linear_speed: 2.5
+
+    # Angular speed bounds applied to randomly generated movement commands
+    min_angular_speed: -2.0
+    max_angular_speed: 2.0
+
+    # Direction change interval center (seconds). Actual per-turtle change interval is
+    # sampled approximately in [direction_change_interval - 1, direction_change_interval + 1]
+    direction_change_interval: 4.0
+
+    # Publish rate (Hz) for /moving_turtles and cmd_vel publishing
+    publish_rate: 20.0
+
+
+turtle_controller:
+  ros__parameters:
+    # If true, always pursue the currently closest turtle (greedy nearest-neighbor)
+    catch_closest_turtle_first: true
+
+    # Controller gains (used for proportional control)
+    linear_gain: 2.0
+    angular_gain: 6.0
+
+    # Distance threshold (meters) to consider a turtle caught
+    catch_distance: 0.5
+
+    # Control loop rate in Hz
+    control_loop_rate: 100.0
+
